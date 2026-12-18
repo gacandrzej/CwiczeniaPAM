@@ -143,7 +143,21 @@ w teams.
 
    ![gradientLiniowy](../../media/2026-12-18-08-20-05.png)
 
-1. Przetestuj działanie.
+1. Przetestuj działanie drawBitmap:
+
+   ```java
+   private void myDrawBitmap(Canvas canvas) {
+        appleBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.apple);
+
+        // Ustaw gęstość na wartość odpowiadającą gęstości ekranu urządzenia
+        DisplayMetrics metrics = getResources().getDisplayMetrics();
+        canvas.setDensity(metrics.densityDpi);
+
+        canvas.drawBitmap(appleBitmap, 0, 0, null);
+    }
+   ```
+
+   ![jablko](../../media/2026-12-18-08-52-26.png)
 
 1. Zdefiniuj własne atrybuty w **res/values/attrs.xml**
 
@@ -152,7 +166,24 @@ w teams.
 1. Dodaj wybrane fonty dla czcionki, a następnie przetestuj napisy po
    ścieżce, po kole.
 
+   ```java
+   Typeface tf =getResources().getFont(R.font.rage);
+   // blue
+   bluePaint = new Paint();
+   bluePaint.setColor(getResources().getColor(R.color.blue,null));
+   bluePaint.setTextSize(125);
+   bluePaint.setStrokeWidth(30);
+   bluePaint.setTypeface(tf);
+   bluePaint.setStyle(Paint.Style.FILL_AND_STROKE);
+   ```
+
+   ![tekst](../../media/2026-12-18-08-49-09.png)
+
 1. Narysuj pieciokąt wykorzystując rysowanie „po ścieżce".
+
+   ```java
+
+   ```
 
 1. Stwórz klasę rysującą wykres funkcji sinus, cosinus, tangens i cotangens z układem, podziałką i
     skalą.
