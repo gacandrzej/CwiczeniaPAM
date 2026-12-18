@@ -14,14 +14,6 @@ w teams.
     kształt:
 
    ```java
-   public class MyTestView extends View {
-   }
-   ```
-
-1. Dodaj konstruktor z dwoma parametrami (Context context, AttributeSet
-    attrs)
-
-   ```java
    private Paint bluePaint = null;
     private Paint redPaint = null;
     private Paint greenPaint = null;
@@ -38,6 +30,15 @@ w teams.
     private final String TAG = "MyOnDraw";
     private Path path;
     private Bitmap appleBitmap;
+
+   public class MyTestView extends View {
+   }
+   ```
+
+1. Dodaj konstruktor z dwoma parametrami (Context context, AttributeSet
+    attrs)
+
+   ```java
    public MyTestView(Context context, @Nullable AttributeSet attrs) {
         super(context, attrs);
         points = new ArrayList<>();
