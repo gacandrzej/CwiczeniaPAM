@@ -35,7 +35,7 @@ zasobu w teams.
 1. Dodaj w onCreate():
 
    ```java
-   alarmManager = (AlarmManager) getSystemService(***ALARM_SERVICE***);
+   alarmManager = (AlarmManager) getSystemService(ALARM_SERVICE);
    ```
 
 1. Dodaj dla MaterialSwitch listener.
