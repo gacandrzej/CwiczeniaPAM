@@ -16,10 +16,13 @@ w teams.
 4. Dodaj konstruktor z dwoma parametrami (Context context, AttributeSet
     attrs)
 5. Zaimplementuj metody:
-    \@Override protected void onDraw(Canvas canvas)
-    \@Override protected void onMeasure(int widthMeasureSpec, int
-    heightMeasureSpec)
+
+   ```java
+    @Override protected void onDraw(Canvas canvas)
+    @Override protected void onMeasure(int widthMeasureSpec, int heightMeasureSpec)
     private void init()  - wywołaj w konstruktorze lub w onDraw()
+   ```
+
 6. Dodaj do activity_main.xml swój widok:
 
     ![image2](media/image2.png)
@@ -36,6 +39,10 @@ w teams.
 8. Wykonaj testy na metodach:
 
    ![image4](media/image4.png)
+
+   ![luk](../../media/2026-12-18-08-18-53.png)
+
+   ![gradientLiniowy](../../media/2026-12-18-08-20-05.png)
 
 9. Przetestuj działanie.
 
@@ -57,15 +64,18 @@ w teams.
    setStrokeWidth(5)
    ```
 
-1. Stwórz klasę rysującą wykres funkcji tangens z układem, podziałką i
+4. Stwórz klasę rysującą wykres funkcji tangens z układem, podziałką i
     skalą.
 
-2. Dodaj obsługę gestów: skalowanie i przesunięcie:
+5. Dodaj obsługę gestów: skalowanie i przesunięcie:
 
     [*https://developer.android.com/training/gestures/scale#scale*](https://developer.android.com/training/gestures/scale#scale)
 
-3. Wykonaj również:
+6. Wykonaj również:
     - zaprojektuj rysowanie gwiazdy na podstawie danych punktów
+
+   ![gwiazda](../../media/2026-12-18-08-16-52.png)
+
     - zaprojektuj rysowanie trapezu
     - dodaj obsługę rysowania przez dotyk
-4. KONIEC.
+7. KONIEC.
